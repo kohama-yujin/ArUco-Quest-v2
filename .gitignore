@@ -1,0 +1,16 @@
+# Python
+**/__pycache__/
+ArUcoProject/AUQ_env/
+*.whl
+
+ArUcoProject/ZED_SDK/*
+!ArUcoProject/ZED_SDK/get_python_api.py
+ArUcoProject/assets/marker_sheet/*.png
+
+# OS / IDE
+.vscode/
+.DS_Store
+
+# Builds
+APK/*
+!APK/ArUcoQuest.apk
