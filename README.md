@@ -1,9 +1,23 @@
 # ArUco-Quest v2
 
-Meta Quest 3 上で ArUco マーカーによるトラッキングを行うプロジェクトです。
-
+## 概要
+Meta Quest 3 上で ArUco マーカーによるトラッキングを行うプロジェクトです。  
 ZED Mini を用いたステレオ RGB / 深度映像を Quest 上へ WebRTC でストリーミングし、立体視表示と深度オクルージョンを実現します。
 
+### 関連プロジェクト
+
+- [ArUco-Quest（オリジナル）](https://github.com/kohama-yujin/ArUco-Quest)
+
+### v2の主な改善点
+
+ArUco-Quest v2では以下の機能が追加されています
+
+- 立体視表示（Stereo rendering）  
+  Meta Quest 3上で両眼視差に対応し、より自然なMR表示を実現
+
+- 深度オクルージョン（Depth Occlusion）  
+  ZED Miniの深度情報を利用し、実物体と仮想物体の前後関係を正しく表現
+  
 ## セットアップ
 
 ZED-mini というステレオカメラを Meta Quest 3 の前面に固定してください。  
